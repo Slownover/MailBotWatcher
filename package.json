@@ -1,0 +1,33 @@
+{
+  "name": "mailbotwatcher",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.ts",
+    "lock:npm": "npm install --package-lock-only --ignore-scripts --no-audit --no-fund",
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Slownover/MailBotWatcher.git"
+  },
+  "keywords": [],
+  "author": "Slownover",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Slownover/MailBotWatcher/issues"
+  },
+  "homepage": "https://github.com/Slownover/MailBotWatcher#readme",
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "imapflow": "^2.12.2",
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}
